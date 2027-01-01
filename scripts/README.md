@@ -21,3 +21,8 @@ The product of the two numbers 5 * 4 = 20
 * **Variable Case Sensitivity:** Matching variable casing (**second** vs. **Second**) so parameter expansion resolves properly.
 * **Arithmetic Expansion (**$((...))**):** Performing integer multiplication natively in Bash without backticks or single-quoted literal strings.
 * **File Permissions (**chmod +x**):** Granting execute permission before running **./scripts/multiply.sh**.
+## 2. setup_workspace.sh — Idempotent Workspace Setup
+Creates nested workspace directories and a timestamped manifest file safely, allowing repeated runs without errors.
+
+## 3. system_health.sh — System Health Monitor
+Captures disk, memory, and process metrics into variables, compares them against thresholds, and returns exit codes.
