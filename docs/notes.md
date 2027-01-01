@@ -72,3 +72,25 @@ nginx version: nginx/1.24.0 (Ubuntu)```
 - Created a feature branch from 'main' and pushed it to 'origin'.
 - Opened a Pull Request on GitHub with a clear summary of changes.
 - Merged the PR on GitHub to keep remote review history visible.
+# Git and GitHub Workflow Notes
+
+## 1. Repository Setup and Initial Commit
+Initializing a Git repository creates the local .git folder that tracks changes, branches, and history.
+- git status: shows which files are modified, staged, or untracked.
+- git add: moves selected changes into staging before committing.
+- git commit: saves a snapshot of staged changes with a message.
+
+## 2. Branching and Feature Work
+Working on feature branches keeps main safe while you build or edit files.
+- feat/system-health-check: feature branch for health check work.
+- feat/pr-workflow-docs: branch used to document the Pull Request workflow.
+
+## 3. Remote Sync and GitHub Push
+origin is the GitHub remote for this repository.
+- git pull origin main: downloads newer commits from GitHub so local main is up to date.
+- git push origin main: uploads local commits from main to GitHub.
+- After merging PR #1 on GitHub, pulling before pushing avoided a rejected push.
+
+## 4. Pull Requests and Collaboration
+Pull Requests let teammates review changes before merging into main.
+- Screenshots in screenshots/ show branch state, commit history, merged PR, and push results.
