@@ -68,3 +68,7 @@ nginx version: nginx/1.24.0 (Ubuntu)```
 ![Sudo Root Password Reset](../screenshots/sudo/sudo%201.png)
 ![Apt Package Update Evidence](../screenshots/sudo/sudo%202.png)
 * **Technical Note on URI Encoding (`%20`):** When referencing files with spaces via relative paths or URLs, spaces are automatically percent-encoded as `%20` because standard URI syntax does not allow literal whitespace characters in paths.
+## Pull Request Workflow
+- Created a feature branch from 'main' and pushed it to 'origin'.
+- Opened a Pull Request on GitHub with a clear summary of changes.
+- Merged the PR on GitHub to keep remote review history visible.
